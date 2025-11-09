@@ -1,5 +1,10 @@
+# папка со временными файлами
 tmp/
+
+# файлы с суффиксами _old и _backup
 *_old
 *_backup
+
+# системный мусор Windows/macOS
 Thumbs.db
 .DS_Store
